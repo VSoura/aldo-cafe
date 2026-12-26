@@ -3,34 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aldo Cafe Eatery Workspace — Salt Lake, Sector 1, Kolkata</title>
-  <meta name="description" content="Aldo Cafe Eatery Workspace in Salt Lake, Sector 1, Kolkata. Specialty coffeehouse, all-day continental eatery, and remote workspace. Open daily 8:00 AM to 10:30 PM." />
-  <meta name="theme-color" content="#231B16" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23231B16'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23F7F3EC' stroke-width='4'/%3E%3Cellipse cx='32' cy='32' rx='8' ry='11' transform='rotate(-20 32 32)' fill='%23B86B43'/%3E%3C/svg%3E" />
+  <title>Aldo — Cafe, Eatery &amp; Workspace · Salt Lake, Kolkata</title>
+  <meta name="description" content="Aldo Cafe Eatery Workspace in CD Block, Sector 1, Salt Lake, Kolkata. Specialty coffee, honest continental food, and an unhurried workspace open daily 8 AM – 10:30 PM." />
+  <meta name="theme-color" content="#1C1613" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231C1613'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='40' font-style='italic' fill='%23F5EFE6'%3EA%3C/text%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <style>
     /* ============================================================
-       BOUTIQUE EDITORIAL TOKENS — FLAT, MATTE, SHARP
+       DESIGN TOKENS — RICH PHYSICAL PAPER & ESPRESSO
        ============================================================ */
     :root {
-      --cream: #F7F3EC;
-      --linen: #EFE8DC;
-      --rule: #D8CFC2;
-      --rule-dark: rgba(247, 243, 236, 0.2);
-      --espresso: #231B16;
-      --charcoal: #3E352F;
-      --muted: #6C6056;
-      --terracotta: #B86B43;
-      --terracotta-dark: #9B5633;
-      --sage: #4A5D4E;
-      --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+      --espresso: #1C1613;
+      --espresso-soft: #261E1A;
+      --cream: #F5EFE6;
+      --cream-card: #FAF6F0;
+      --paper: #ECE4D7;
+      --ink: #2A221D;
+      --muted: #62564D;
+      --rule: rgba(28, 22, 19, 0.16);
+      --rule-strong: rgba(28, 22, 19, 0.34);
+      --rule-light: rgba(245, 239, 230, 0.2);
+      --terracotta: #A95A35;
+      --terracotta-dark: #8D4828;
+      --terracotta-warm: #D98B63;
+      --sage: #3F5243;
+      --display: "Fraunces", Georgia, "Times New Roman", serif;
       --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --container: 1200px;
-      --nav-h: 64px;
+      --container: 1220px;
+      --nav-h: 66px;
     }
 
     *, *::before, *::after {
@@ -50,7 +54,7 @@
       font-size: 15px;
       line-height: 1.62;
       background-color: var(--cream);
-      color: var(--charcoal);
+      color: var(--ink);
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       overflow-x: hidden;
@@ -92,121 +96,106 @@
 
     @media (min-width: 768px) {
       .container {
-        padding-inline: 40px;
+        padding-inline: 44px;
       }
     }
 
-    /* Restraint: compact vertical rhythm */
     .band {
-      padding-block: 54px;
+      padding-block: 60px;
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 960px) {
       .band {
-        padding-block: 68px;
+        padding-block: 84px;
       }
     }
 
-    .rule-top {
-      border-top: 1px solid var(--rule);
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--display);
+      font-weight: 500;
+      color: var(--espresso);
+      font-variation-settings: "SOFT" 75, "WONK" 0;
+      letter-spacing: -0.02em;
     }
 
-    .rule-bottom {
-      border-bottom: 1px solid var(--rule);
+    .display-lg {
+      font-size: clamp(2.1rem, 3.8vw, 3.15rem);
+      line-height: 1.1;
     }
 
-    /* Matte buttons & understated text links */
-    .btn-matte {
+    /* Matte Tactile Buttons & Links */
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 12px 22px;
-      background-color: var(--espresso);
-      color: var(--cream);
-      border: 1px solid var(--espresso);
-      border-radius: 2px;
+      padding: 13px 24px;
       font-size: 0.85rem;
-      font-weight: 500;
-      letter-spacing: 0.03em;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      border-radius: 2px;
       white-space: nowrap;
       transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
-    .btn-matte:hover {
-      background-color: var(--terracotta);
-      border-color: var(--terracotta);
-      color: #fff;
-    }
-
-    .btn-matte-accent {
-      background-color: var(--terracotta);
-      border-color: var(--terracotta);
-      color: #fff;
-    }
-
-    .btn-matte-accent:hover {
-      background-color: var(--terracotta-dark);
-      border-color: var(--terracotta-dark);
-    }
-
-    .btn-matte-light {
+    .btn-cream {
       background-color: var(--cream);
       color: var(--espresso);
       border: 1px solid var(--cream);
     }
 
-    .btn-matte-light:hover {
+    .btn-cream:hover {
       background-color: var(--terracotta);
       border-color: var(--terracotta);
-      color: #fff;
+      color: var(--cream);
     }
 
-    .text-link {
+    .btn-espresso {
+      background-color: var(--espresso);
+      color: var(--cream);
+      border: 1px solid var(--espresso);
+    }
+
+    .btn-espresso:hover {
+      background-color: var(--terracotta);
+      border-color: var(--terracotta);
+      color: var(--cream);
+    }
+
+    .btn-terracotta {
+      background-color: var(--terracotta);
+      color: var(--cream);
+      border: 1px solid var(--terracotta);
+    }
+
+    .btn-terracotta:hover {
+      background-color: var(--terracotta-dark);
+      border-color: var(--terracotta-dark);
+    }
+
+    .u-link {
       display: inline-block;
       font-size: 0.88rem;
       font-weight: 500;
       color: var(--espresso);
       padding-bottom: 3px;
       border-bottom: 1px solid var(--espresso);
-      letter-spacing: 0.01em;
       transition: color 0.2s ease, border-color 0.2s ease;
     }
 
-    .text-link:hover {
+    .u-link:hover {
       color: var(--terracotta);
       border-color: var(--terracotta);
     }
 
-    .text-link-light {
+    .u-link-light {
       color: var(--cream);
-      border-bottom-color: rgba(247, 243, 236, 0.7);
+      border-bottom-color: rgba(245, 239, 230, 0.72);
     }
 
-    .text-link-light:hover {
-      color: #E6B18F;
-      border-bottom-color: #E6B18F;
-    }
-
-    /* Typography */
-    h1, h2, h3, h4 {
-      font-family: var(--serif);
-      font-weight: 500;
-      color: var(--espresso);
-      letter-spacing: -0.012em;
-    }
-
-    .display-title {
-      font-size: clamp(2rem, 3.6vw, 2.85rem);
-      line-height: 1.12;
-    }
-
-    .index-num {
-      font-family: var(--serif);
-      font-style: italic;
-      font-size: 1rem;
-      color: var(--terracotta);
-      display: block;
-      margin-bottom: 10px;
+    .u-link-light:hover {
+      color: var(--terracotta-warm);
+      border-bottom-color: var(--terracotta-warm);
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -215,7 +204,7 @@
     }
 
     /* ============================================================
-       1. FLAT MATTE HEADER
+       1. NAVBAR — EXPRESSIVE "Aldo" WORDMARK ECHOING THE MURAL
        ============================================================ */
     .site-header {
       position: fixed;
@@ -237,54 +226,37 @@
       width: 100%;
     }
 
-    .brand {
+    .wordmark {
       display: inline-flex;
       align-items: baseline;
-      gap: 12px;
+      gap: 11px;
       line-height: 1;
     }
 
-    .brand-wordmark {
-      font-family: var(--serif);
-      font-size: 1.4rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
+    .wordmark-name {
+      font-family: var(--display);
+      font-size: 1.92rem;
+      font-weight: 500;
+      font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 72;
+      letter-spacing: -0.04em;
       color: var(--espresso);
-      display: inline-flex;
-      align-items: center;
+      line-height: 0.9;
     }
 
-    .brand-wordmark .bean-o {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 0.78em;
-      height: 0.78em;
-      border-radius: 50%;
-      border: 1.8px solid var(--espresso);
-      margin-left: -0.06em;
-      margin-right: 0.08em;
+    .wordmark-name .dot {
+      color: var(--terracotta);
     }
 
-    .brand-wordmark .bean-o::after {
-      content: "";
-      width: 0.34em;
-      height: 0.44em;
-      border-radius: 50%;
-      background-color: var(--terracotta);
-      transform: rotate(-18deg);
-    }
-
-    .brand-sub {
+    .wordmark-tag {
       display: none;
-      font-size: 0.7rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: lowercase;
       color: var(--muted);
     }
 
     @media (min-width: 640px) {
-      .brand-sub {
+      .wordmark-tag {
         display: inline;
       }
     }
@@ -305,7 +277,7 @@
     .nav-links a {
       font-size: 0.84rem;
       font-weight: 500;
-      color: var(--charcoal);
+      color: var(--ink);
       padding-bottom: 2px;
       border-bottom: 1px solid transparent;
       transition: color 0.18s ease, border-color 0.18s ease;
@@ -313,13 +285,13 @@
 
     .nav-links a:hover,
     .nav-links a.active {
-      color: var(--espresso);
+      color: var(--terracotta);
       border-bottom-color: var(--terracotta);
     }
 
-    .nav-cta {
+    .nav-btn {
       display: none;
-      padding: 8px 16px;
+      padding: 9px 18px;
       font-size: 0.8rem;
     }
 
@@ -329,14 +301,14 @@
       justify-content: center;
       width: 38px;
       height: 38px;
-      border: 1px solid var(--rule);
+      border: 1px solid var(--rule-strong);
       border-radius: 2px;
       color: var(--espresso);
     }
 
-    @media (min-width: 860px) {
+    @media (min-width: 820px) {
       .nav-links { display: flex; }
-      .nav-cta { display: inline-flex; }
+      .nav-btn { display: inline-flex; }
       .menu-toggle { display: none; }
     }
 
@@ -345,8 +317,8 @@
       inset-inline: 0;
       top: var(--nav-h);
       background-color: var(--cream);
-      border-bottom: 1px solid var(--rule);
-      padding: 12px 22px 22px;
+      border-bottom: 1px solid var(--rule-strong);
+      padding: 10px 22px 22px;
       z-index: 39;
       display: none;
       flex-direction: column;
@@ -358,292 +330,259 @@
 
     .mobile-drawer a {
       padding: 12px 0;
-      font-family: var(--serif);
-      font-size: 1.15rem;
+      font-family: var(--display);
+      font-size: 1.2rem;
       color: var(--espresso);
       border-bottom: 1px solid var(--rule);
     }
 
-    .mobile-drawer .btn-matte {
+    .mobile-drawer .btn {
       margin-top: 16px;
-      padding: 12px 18px;
       font-family: var(--sans);
       font-size: 0.86rem;
       border-bottom: 1px solid var(--espresso);
     }
 
     /* ============================================================
-       2. FULL-BLEED HERO — PHOTO 1, BOTTOM-LEFT EDITORIAL TYPE
+       2. HERO — FULL-BLEED MURAL & BOOTH, RICH BOTTOM VIGNETTE
        ============================================================ */
     .hero {
       position: relative;
       margin-top: var(--nav-h);
       height: calc(100svh - var(--nav-h));
       min-height: 520px;
-      max-height: 780px;
+      max-height: 790px;
       background-color: var(--espresso);
       overflow: hidden;
       display: flex;
       align-items: flex-end;
     }
 
-    .hero-photo {
+    .hero-img {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 44%;
-      filter: contrast(1.04) saturate(0.92);
+      object-position: center 42%;
+      filter: contrast(1.06) saturate(0.94);
     }
 
-    .hero-scrim {
+    .hero-vignette {
       position: absolute;
       inset: 0;
-      background: linear-gradient(
-        to top,
-        rgba(22, 16, 12, 0.88) 0%,
-        rgba(22, 16, 12, 0.48) 44%,
-        rgba(22, 16, 12, 0.14) 100%
-      );
+      background:
+        radial-gradient(ellipse at 70% 25%, rgba(28, 22, 19, 0.05) 0%, rgba(28, 22, 19, 0.42) 100%),
+        linear-gradient(
+          to top,
+          rgba(18, 13, 10, 0.94) 0%,
+          rgba(28, 22, 19, 0.68) 36%,
+          rgba(28, 22, 19, 0.22) 66%,
+          rgba(28, 22, 19, 0.1) 100%
+        );
       pointer-events: none;
     }
 
-    .hero-content {
+    .hero-inner {
       position: relative;
       z-index: 2;
       width: 100%;
-      padding-bottom: 42px;
-      padding-top: 40px;
+      padding-bottom: 68px;
     }
 
     @media (min-width: 768px) {
-      .hero-content {
-        padding-bottom: 54px;
+      .hero-inner {
+        padding-bottom: 62px;
       }
     }
 
-    .hero-text {
-      max-width: 620px;
+    .hero-copy {
+      max-width: 680px;
       text-align: left;
     }
 
-    .hero-headline {
-      font-family: var(--serif);
-      font-size: clamp(2.2rem, 5vw, 3.8rem);
-      font-weight: 400;
-      line-height: 1.08;
+    .hero-title {
+      font-family: var(--display);
+      font-size: clamp(2.4rem, 5.4vw, 4.35rem);
+      font-weight: 500;
+      font-variation-settings: "SOFT" 80, "WONK" 0, "opsz" 144;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
       color: var(--cream);
-      letter-spacing: -0.02em;
       margin-bottom: 14px;
     }
 
-    .hero-meta {
-      font-size: 0.94rem;
-      color: rgba(247, 243, 236, 0.84);
-      margin-bottom: 24px;
-      letter-spacing: 0.01em;
+    .hero-sub {
+      font-size: 0.96rem;
+      color: rgba(245, 239, 230, 0.86);
+      letter-spacing: 0.02em;
+      margin-bottom: 28px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 22px;
+      gap: 24px;
     }
 
     /* ============================================================
-       3. ALTERNATING EDITORIAL SPLITS — SPACES & WORKSPACE
+       3. EDITORIAL INTRO (GENEROUS WHITESPACE, NO DUPLICATE PHOTO)
        ============================================================ */
-    .split-row {
+    .intro-band {
+      padding-block: 74px;
+      background-color: var(--cream);
+    }
+
+    @media (min-width: 960px) {
+      .intro-band {
+        padding-block: 104px;
+      }
+    }
+
+    .intro-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 28px;
-      align-items: center;
+      align-items: end;
     }
 
-    @media (min-width: 860px) {
-      .split-60-40 {
-        grid-template-columns: 1.45fr 1fr;
-        gap: 54px;
-      }
-      .split-40-60 {
-        grid-template-columns: 1fr 1.45fr;
-        gap: 54px;
-      }
-      .split-35-65 {
-        grid-template-columns: 0.85fr 1.5fr;
-        gap: 54px;
-        align-items: start;
+    @media (min-width: 900px) {
+      .intro-grid {
+        grid-template-columns: 1.65fr 0.75fr;
+        gap: 64px;
       }
     }
 
-    .editorial-photo {
-      width: 100%;
-      overflow: hidden;
-      background-color: var(--linen);
-      border: 1px solid var(--rule);
-    }
-
-    .editorial-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .photo-cafe {
-      aspect-ratio: 4 / 3;
-    }
-
-    .photo-cafe img {
-      object-position: center 84%;
-    }
-
-    .photo-workspace {
-      aspect-ratio: 4 / 3;
-    }
-
-    .photo-workspace img {
-      object-position: center 52%;
-    }
-
-    .photo-caption {
-      font-family: var(--serif);
-      font-style: italic;
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-top: 8px;
-    }
-
-    .split-copy p {
-      color: var(--charcoal);
-      font-size: 0.98rem;
-      line-height: 1.66;
-      margin-top: 14px;
-      max-width: 44ch;
-    }
-
-    .split-footnote {
-      margin-top: 20px;
-      padding-top: 14px;
-      border-top: 1px solid var(--rule);
-      font-size: 0.82rem;
-      color: var(--muted);
-      letter-spacing: 0.02em;
-    }
-
-    /* Dark Contrast Split — Work From Aldo */
-    .workspace-band {
-      background-color: var(--espresso);
-      color: var(--cream);
-      border-block: 1px solid var(--espresso);
-    }
-
-    .workspace-band h2 {
-      color: var(--cream);
-    }
-
-    .workspace-band .index-num {
-      color: #DF956C;
-    }
-
-    .workspace-band .split-copy p {
-      color: rgba(247, 243, 236, 0.82);
-    }
-
-    .workspace-band .editorial-photo {
-      border-color: var(--rule-dark);
-      background-color: #1A130F;
-    }
-
-    .workspace-list {
-      list-style: none;
-      margin: 22px 0 26px;
-      border-top: 1px solid var(--rule-dark);
-    }
-
-    .workspace-list li {
-      padding: 10px 0;
-      border-bottom: 1px solid var(--rule-dark);
-      font-size: 0.88rem;
-      color: rgba(247, 243, 236, 0.88);
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .workspace-list li span {
-      color: rgba(247, 243, 236, 0.56);
-      font-size: 0.78rem;
-    }
-
-    /* Hairline Spec Ledger (Patio & Group Room) */
-    .ledger-table {
-      list-style: none;
-      margin: 22px 0 24px;
-      border-top: 1px solid var(--rule);
-    }
-
-    .ledger-table li {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 16px;
-      padding: 11px 0;
-      border-bottom: 1px solid var(--rule);
-      font-size: 0.9rem;
-    }
-
-    .ledger-table li span {
-      color: var(--muted);
-    }
-
-    .ledger-table li strong {
-      font-weight: 500;
+    .intro-statement {
+      font-family: var(--display);
+      font-size: clamp(1.55rem, 2.7vw, 2.3rem);
+      font-weight: 400;
+      font-variation-settings: "SOFT" 70, "WONK" 0;
+      line-height: 1.34;
+      letter-spacing: -0.018em;
       color: var(--espresso);
-      text-align: right;
+      max-width: 28ch;
+    }
+
+    .intro-side {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--muted);
+      border-left: 1px solid var(--rule-strong);
+      padding-left: 20px;
+    }
+
+    .intro-side a {
+      margin-top: 14px;
     }
 
     /* ============================================================
-       4. PRINTED CAFE MENU — 2-COL TYPOGRAPHY + SIDE PHOTO GRID
+       4. MENU — MAGAZINE PHOTO STRIP AT TOP + PRINTED MENU BELOW
        ============================================================ */
     .menu-band {
-      background-color: var(--linen);
+      background-color: var(--paper);
       border-block: 1px solid var(--rule);
     }
 
-    .menu-head {
+    .menu-header {
       display: flex;
       flex-direction: column;
       gap: 10px;
-      padding-bottom: 22px;
-      border-bottom: 1px solid var(--rule);
+      margin-bottom: 30px;
     }
 
     @media (min-width: 820px) {
-      .menu-head {
+      .menu-header {
         flex-direction: row;
         align-items: flex-end;
         justify-content: space-between;
       }
     }
 
-    .menu-head p {
+    .menu-header p {
       font-size: 0.88rem;
       color: var(--muted);
-      max-width: 52ch;
     }
 
-    /* Minimal Underline Filter Bar */
+    /* Asymmetrical Magazine-Style 6-Photo Strip (All 6 Real Food/Coffee Photos) */
+    .magazine-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-bottom: 48px;
+    }
+
+    @media (min-width: 900px) {
+      .magazine-grid {
+        grid-template-columns: repeat(12, 1fr);
+        gap: 16px 14px;
+      }
+      .mag-span-5 { grid-column: span 5; }
+      .mag-span-4 { grid-column: span 4; }
+      .mag-span-3 { grid-column: span 3; }
+
+      .mag-row-top .mag-frame {
+        height: 250px;
+      }
+      .mag-row-bottom .mag-frame {
+        height: 300px;
+      }
+    }
+
+    .mag-frame {
+      overflow: hidden;
+      background-color: var(--cream);
+      border: 1px solid var(--rule);
+      aspect-ratio: 4 / 3;
+    }
+
+    @media (min-width: 900px) {
+      .mag-frame {
+        aspect-ratio: auto;
+      }
+    }
+
+    .mag-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .mag-item:hover .mag-frame img {
+      transform: scale(1.03);
+    }
+
+    .mag-item figcaption {
+      font-family: var(--display);
+      font-style: italic;
+      font-size: 0.84rem;
+      color: var(--ink);
+      margin-top: 7px;
+      line-height: 1.3;
+    }
+
+    .mag-item figcaption span {
+      font-family: var(--sans);
+      font-style: normal;
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+
+    /* Underline Menu Filter Bar */
     .menu-filters {
       display: flex;
       flex-direction: column;
       gap: 14px;
       padding-block: 16px;
+      border-top: 1px solid var(--espresso);
       border-bottom: 1px solid var(--rule);
-      margin-bottom: 34px;
+      margin-bottom: 28px;
     }
 
-    @media (min-width: 960px) {
+    @media (min-width: 900px) {
       .menu-filters {
         flex-direction: row;
         align-items: center;
@@ -654,62 +593,48 @@
     .filter-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 20px;
+      gap: 8px 22px;
       align-items: center;
     }
 
-    .filter-link {
-      font-size: 0.84rem;
+    .filter-btn {
+      font-size: 0.85rem;
       font-weight: 500;
       color: var(--muted);
-      padding-bottom: 4px;
+      padding-bottom: 3px;
       border-bottom: 1.5px solid transparent;
-      transition: color 0.18s ease, border-color 0.18s ease;
       white-space: nowrap;
+      transition: color 0.18s ease, border-color 0.18s ease;
     }
 
-    .filter-link:hover {
+    .filter-btn:hover {
       color: var(--espresso);
     }
 
-    .filter-link.active {
+    .filter-btn.active {
       color: var(--espresso);
       border-bottom-color: var(--espresso);
     }
 
-    .diet-row .filter-link {
-      font-size: 0.78rem;
-      letter-spacing: 0.04em;
+    .diet-row .filter-btn {
+      font-size: 0.76rem;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
     }
 
-    .diet-row .filter-link.active {
+    .diet-row .filter-btn.active {
       color: var(--sage);
       border-bottom-color: var(--sage);
     }
 
-    .diet-row .filter-link[data-diet="non-veg"].active {
+    .diet-row .filter-btn[data-diet="non-veg"].active {
       color: var(--terracotta);
       border-bottom-color: var(--terracotta);
     }
 
-    /* Asymmetrical 62 / 38 Menu + Side Photo Grid */
-    .menu-layout {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 42px;
-      align-items: start;
-    }
-
-    @media (min-width: 1020px) {
-      .menu-layout {
-        grid-template-columns: 1.58fr 1fr;
-        gap: 48px;
-      }
-    }
-
+    /* Printed 2-Column Menu Ledger */
     .menu-group + .menu-group {
-      margin-top: 32px;
+      margin-top: 34px;
     }
 
     .menu-group-head {
@@ -717,35 +642,34 @@
       align-items: baseline;
       justify-content: space-between;
       padding-bottom: 8px;
-      margin-bottom: 6px;
       border-bottom: 1px solid var(--espresso);
     }
 
     .menu-group-head h3 {
-      font-size: 1.32rem;
+      font-size: 1.42rem;
     }
 
     .menu-group-head span {
-      font-size: 0.75rem;
-      color: var(--muted);
-      letter-spacing: 0.06em;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
+      color: var(--muted);
     }
 
     .menu-cols {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 0 32px;
+      gap: 0 44px;
     }
 
-    @media (min-width: 680px) {
+    @media (min-width: 760px) {
       .menu-cols {
         grid-template-columns: repeat(2, 1fr);
       }
     }
 
     .menu-entry {
-      padding-block: 13px;
+      padding-block: 14px;
       border-bottom: 1px solid var(--rule);
     }
 
@@ -753,18 +677,18 @@
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
     }
 
     .menu-entry-name {
-      font-family: var(--serif);
-      font-size: 1.02rem;
+      font-family: var(--display);
+      font-size: 1.05rem;
       font-weight: 500;
-      line-height: 1.28;
+      line-height: 1.3;
       color: var(--espresso);
     }
 
-    .menu-code {
+    .diet-code {
       font-size: 0.68rem;
       font-weight: 600;
       letter-spacing: 0.06em;
@@ -774,22 +698,22 @@
       flex-shrink: 0;
     }
 
-    .menu-code.nv {
+    .diet-code.nv {
       color: var(--terracotta);
     }
 
     .menu-entry-desc {
-      font-size: 0.82rem;
+      font-size: 0.83rem;
       line-height: 1.5;
       color: var(--muted);
       margin-top: 4px;
     }
 
-    .menu-fav-note {
+    .fav-note {
       display: inline-block;
-      font-family: var(--serif);
+      font-family: var(--display);
       font-style: italic;
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       color: var(--terracotta-dark);
       margin-top: 3px;
     }
@@ -806,229 +730,259 @@
       color: var(--muted);
     }
 
-    /* Right-side Editorial Dish Photo Sheet (All 6 Real Food/Coffee Photos) */
-    .menu-photos-aside {
-      border-top: 1px solid var(--espresso);
-      padding-top: 14px;
+    /* ============================================================
+       5. WORK FROM ALDO — DEEP ESPRESSO DARK SECTION
+       ============================================================ */
+    .workspace-band {
+      background-color: var(--espresso);
+      color: var(--cream);
     }
 
-    @media (min-width: 1020px) {
-      .menu-photos-aside {
-        position: sticky;
-        top: calc(var(--nav-h) + 24px);
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .workspace-grid {
+        grid-template-columns: 1.18fr 1fr;
+        gap: 64px;
       }
     }
 
-    .aside-heading {
-      font-family: var(--serif);
-      font-style: italic;
-      font-size: 0.94rem;
-      color: var(--espresso);
+    .workspace-frame {
+      overflow: hidden;
+      border: 1px solid var(--rule-light);
+      aspect-ratio: 4 / 3;
+      background-color: #140F0D;
+    }
+
+    .workspace-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 52%;
+    }
+
+    .workspace-copy h2 {
+      color: var(--cream);
       margin-bottom: 16px;
     }
 
-    .dish-photo-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px 14px;
+    .workspace-copy p {
+      color: rgba(245, 239, 230, 0.82);
+      font-size: 0.99rem;
+      line-height: 1.68;
+      max-width: 44ch;
     }
 
-    .dish-figure img {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      border: 1px solid var(--rule);
+    .workspace-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 20px;
+      margin-block: 24px 30px;
+      padding-block: 14px;
+      border-block: 1px solid var(--rule-light);
+      font-size: 0.86rem;
+      line-height: 1.5;
+      color: var(--cream);
+      letter-spacing: 0.015em;
+    }
+
+    .workspace-tags span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      color: var(--cream);
+    }
+
+    .workspace-tags span::before {
+      content: "";
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background-color: var(--terracotta-warm);
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       6. OUR STORY + MONOGRAM STAMP + SOCIAL PROOF
+       ============================================================ */
+    .story-band {
       background-color: var(--cream);
     }
 
-    .dish-figure figcaption {
-      font-family: var(--serif);
-      font-style: italic;
-      font-size: 0.78rem;
-      line-height: 1.35;
-      color: var(--charcoal);
-      margin-top: 6px;
-    }
-
-    /* ============================================================
-       5. STORY & COMMUNITY NOTES (ASYMMETRICAL 40 / 60)
-       ============================================================ */
-    .story-facts {
-      list-style: none;
-      margin-top: 22px;
-      border-top: 1px solid var(--rule);
-    }
-
-    .story-facts li {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 10px 0;
-      border-bottom: 1px solid var(--rule);
-      font-size: 0.85rem;
-    }
-
-    .story-facts li span {
-      color: var(--muted);
-    }
-
-    .story-facts li strong {
-      font-weight: 500;
-      color: var(--espresso);
-      text-align: right;
-    }
-
-    .story-statement {
-      font-family: var(--serif);
-      font-size: clamp(1.22rem, 2vw, 1.55rem);
-      font-weight: 400;
-      line-height: 1.52;
-      color: var(--espresso);
-      padding-bottom: 28px;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .notes-list {
-      margin-top: 26px;
+    .story-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 20px;
+      gap: 32px;
+      align-items: start;
     }
 
-    @media (min-width: 680px) {
-      .notes-list {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 24px;
+    @media (min-width: 860px) {
+      .story-grid {
+        grid-template-columns: 0.55fr 1.45fr;
+        gap: 60px;
       }
     }
 
-    .guest-note {
-      padding-left: 14px;
-      border-left: 2px solid var(--rule);
+    .stamp-wrap {
       display: flex;
-      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    @media (min-width: 860px) {
+      .stamp-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+      }
+    }
+
+    .sleeve-stamp {
+      width: 118px;
+      height: 118px;
+      color: var(--terracotta);
+      flex-shrink: 0;
+    }
+
+    .story-copy {
+      font-family: var(--display);
+      font-size: clamp(1.38rem, 2.3vw, 1.92rem);
+      font-weight: 400;
+      font-variation-settings: "SOFT" 70, "WONK" 0;
+      line-height: 1.44;
+      letter-spacing: -0.015em;
+      color: var(--espresso);
+      max-width: 38ch;
+    }
+
+    .social-proof-strip {
+      margin-top: 34px;
+      padding-top: 22px;
+      border-top: 1px solid var(--rule-strong);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
       justify-content: space-between;
-      gap: 10px;
+      gap: 10px 24px;
     }
 
-    .guest-note p {
-      font-family: var(--serif);
-      font-style: italic;
-      font-size: 0.92rem;
-      line-height: 1.55;
-      color: var(--charcoal);
+    .proof-line {
+      font-family: var(--display);
+      font-size: clamp(1.1rem, 1.8vw, 1.38rem);
+      font-weight: 600;
+      color: var(--espresso);
+      letter-spacing: -0.01em;
     }
 
-    .guest-note cite {
-      font-style: normal;
-      font-size: 0.72rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+    .proof-meta {
+      font-size: 0.82rem;
       color: var(--muted);
+      letter-spacing: 0.03em;
     }
 
     /* ============================================================
-       6. RESERVATION SLIP — COMPACT WHATSAPP BOOKING
+       7. WHATSAPP RESERVATION SLIP — PHYSICAL DASHED ORDER CARD
        ============================================================ */
     .booking-band {
-      background-color: var(--linen);
+      background-color: var(--paper);
       border-block: 1px solid var(--rule);
     }
 
-    .reservation-slip {
-      background-color: var(--cream);
-      border: 1px solid var(--espresso);
+    .slip-card {
+      background-color: var(--cream-card);
+      border: 1px dashed rgba(28, 22, 19, 0.42);
+      border-radius: 2px;
+      padding: 28px 24px;
+    }
+
+    @media (min-width: 768px) {
+      .slip-card {
+        padding: 38px 42px;
+      }
+    }
+
+    .slip-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding-bottom: 16px;
+      margin-bottom: 26px;
+      border-bottom: 1px dashed var(--rule-strong);
+    }
+
+    .slip-top-bar h2 {
+      font-size: clamp(1.65rem, 2.6vw, 2.1rem);
+    }
+
+    .slip-top-bar span {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .slip-grid {
       display: grid;
       grid-template-columns: 1fr;
+      gap: 28px;
     }
 
-    @media (min-width: 860px) {
-      .reservation-slip {
-        grid-template-columns: 0.78fr 1.22fr;
+    @media (min-width: 880px) {
+      .slip-grid {
+        grid-template-columns: 0.65fr 1.35fr;
+        gap: 48px;
       }
     }
 
-    .slip-left {
-      padding: 28px 26px;
-      border-bottom: 1px solid var(--rule);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    @media (min-width: 860px) {
-      .slip-left {
-        padding: 34px 32px;
-        border-bottom: 0;
-        border-right: 1px solid var(--rule);
-      }
-    }
-
-    .slip-left p {
+    .slip-aside p {
       font-size: 0.9rem;
       color: var(--muted);
-      margin-top: 10px;
-      max-width: 34ch;
+      line-height: 1.65;
+      margin-bottom: 16px;
     }
 
-    .slip-meta {
-      list-style: none;
-      border-top: 1px solid var(--rule);
-      font-size: 0.84rem;
-    }
-
-    .slip-meta li {
-      padding: 8px 0;
-      border-bottom: 1px solid var(--rule);
+    .slip-contact {
+      font-size: 0.86rem;
+      line-height: 1.85;
       color: var(--espresso);
     }
 
-    .slip-meta li span {
-      display: block;
-      font-size: 0.69rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--muted);
-    }
-
-    .slip-right {
-      padding: 28px 26px;
-    }
-
-    @media (min-width: 860px) {
-      .slip-right {
-        padding: 34px 36px;
-      }
-    }
-
     .slip-form {
+      display: grid;
+      gap: 18px;
+    }
+
+    .slip-row-2 {
       display: grid;
       grid-template-columns: 1fr;
       gap: 16px;
     }
 
     @media (min-width: 560px) {
-      .slip-form-row {
-        display: grid;
+      .slip-row-2 {
         grid-template-columns: repeat(2, 1fr);
-        gap: 18px;
+        gap: 20px;
       }
-    }
-
-    .slip-form-row {
-      display: grid;
-      gap: 16px;
     }
 
     .slip-label {
       display: block;
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       font-weight: 600;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.11em;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 6px;
+      margin-bottom: 7px;
     }
 
     .type-row {
@@ -1045,19 +999,17 @@
 
     .type-opt {
       padding: 9px 8px;
-      border: 1px solid var(--rule);
+      border: 1px solid var(--rule-strong);
       border-radius: 2px;
-      background-color: transparent;
       font-size: 0.78rem;
       font-weight: 500;
-      color: var(--charcoal);
+      color: var(--ink);
       text-align: center;
       transition: all 0.18s ease;
     }
 
     .type-opt:hover {
       border-color: var(--espresso);
-      color: var(--espresso);
     }
 
     .type-opt.active {
@@ -1071,10 +1023,10 @@
       padding: 9px 0;
       background: transparent;
       border: 0;
-      border-bottom: 1px solid var(--charcoal);
+      border-bottom: 1px solid var(--espresso);
       border-radius: 0;
-      color: var(--espresso);
       font-size: 0.92rem;
+      color: var(--espresso);
     }
 
     .slip-input:focus {
@@ -1084,24 +1036,24 @@
 
     .slip-preview {
       font-size: 0.8rem;
-      line-height: 1.5;
+      line-height: 1.55;
       color: var(--muted);
-      padding-top: 8px;
-      border-top: 1px dashed var(--rule);
+      padding-top: 12px;
+      border-top: 1px dashed var(--rule-strong);
     }
 
-    .slip-footer {
+    .slip-actions {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 16px;
-      margin-top: 4px;
     }
 
     .form-error {
       display: none;
       font-size: 0.8rem;
-      color: #9A3412;
+      color: var(--terracotta-dark);
+      font-weight: 500;
     }
 
     .form-error.visible {
@@ -1124,46 +1076,41 @@
     }
 
     /* ============================================================
-       7. VISIT US & SLIM FOOTER
+       8. VISIT US & FOOTER
        ============================================================ */
-    .visit-rows {
-      list-style: none;
-      margin: 22px 0 24px;
-      border-top: 1px solid var(--rule);
+    .visit-band {
+      background-color: var(--cream);
     }
 
-    .visit-rows li {
-      padding: 13px 0;
-      border-bottom: 1px solid var(--rule);
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: stretch;
     }
 
-    .visit-rows h3 {
-      font-family: var(--sans);
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 3px;
+    @media (min-width: 880px) {
+      .visit-grid {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 54px;
+      }
     }
 
-    .visit-rows p,
-    .visit-rows a {
-      font-size: 0.94rem;
+    .visit-copy h2 {
+      margin-bottom: 20px;
+    }
+
+    .visit-address {
+      font-size: 0.98rem;
+      line-height: 1.72;
       color: var(--espresso);
+      margin-bottom: 14px;
     }
 
-    .visit-rows a:hover {
-      color: var(--terracotta);
-    }
-
-    .visit-note {
-      display: block;
-      font-family: var(--serif);
-      font-style: italic;
-      font-size: 0.82rem;
+    .visit-hours {
+      font-size: 0.9rem;
       color: var(--muted);
-      margin-top: 2px;
+      margin-bottom: 24px;
     }
 
     .visit-links {
@@ -1174,10 +1121,9 @@
 
     .map-box {
       position: relative;
-      border: 1px solid var(--rule);
-      background-color: var(--linen);
-      min-height: 320px;
-      height: 100%;
+      border: 1px solid var(--rule-strong);
+      background-color: var(--paper);
+      min-height: 300px;
     }
 
     .map-fallback {
@@ -1187,15 +1133,13 @@
       flex-direction: column;
       align-items: flex-start;
       justify-content: flex-end;
-      padding: 26px;
-      color: var(--charcoal);
-      background-color: var(--linen);
+      padding: 24px;
       z-index: 0;
     }
 
     .map-fallback strong {
-      font-family: var(--serif);
-      font-size: 1.15rem;
+      font-family: var(--display);
+      font-size: 1.2rem;
       font-weight: 500;
       color: var(--espresso);
     }
@@ -1203,7 +1147,7 @@
     .map-fallback span {
       font-size: 0.84rem;
       color: var(--muted);
-      margin-top: 3px;
+      margin-top: 2px;
     }
 
     .map-box iframe {
@@ -1211,17 +1155,17 @@
       z-index: 1;
       width: 100%;
       height: 100%;
-      min-height: 320px;
+      min-height: 300px;
       border: 0;
       background: transparent;
-      filter: sepia(0.16) contrast(0.96) saturate(0.86);
+      filter: sepia(0.18) contrast(0.97) saturate(0.85);
     }
 
     /* Footer */
     .site-footer {
       background-color: var(--espresso);
       color: var(--cream);
-      padding-block: 36px 26px;
+      padding-block: 40px 28px;
     }
 
     @media (max-width: 767px) {
@@ -1235,7 +1179,7 @@
       flex-direction: column;
       gap: 18px;
       padding-bottom: 24px;
-      border-bottom: 1px solid var(--rule-dark);
+      border-bottom: 1px solid var(--rule-light);
     }
 
     @media (min-width: 820px) {
@@ -1246,21 +1190,17 @@
       }
     }
 
-    .site-footer .brand-wordmark {
+    .site-footer .wordmark-name {
       color: var(--cream);
     }
 
-    .site-footer .brand-wordmark .bean-o {
-      border-color: var(--cream);
-    }
-
-    .site-footer .brand-sub {
-      color: rgba(247, 243, 236, 0.58);
+    .site-footer .wordmark-tag {
+      color: rgba(245, 239, 230, 0.58);
     }
 
     .footer-amenities {
       font-size: 0.82rem;
-      color: rgba(247, 243, 236, 0.72);
+      color: rgba(245, 239, 230, 0.72);
       margin-top: 8px;
     }
 
@@ -1270,20 +1210,20 @@
       gap: 10px 22px;
       list-style: none;
       font-size: 0.82rem;
-      color: rgba(247, 243, 236, 0.78);
+      color: rgba(245, 239, 230, 0.78);
     }
 
     .footer-nav a:hover {
-      color: #E6B18F;
+      color: var(--terracotta-warm);
     }
 
     .footer-copy {
       padding-top: 16px;
       font-size: 0.76rem;
-      color: rgba(247, 243, 236, 0.52);
+      color: rgba(245, 239, 230, 0.52);
     }
 
-    /* Minimal flat bottom-right WhatsApp link (no shadow, sharp 2px) */
+    /* Minimal matte floating WhatsApp action */
     .wa-dock {
       position: fixed;
       right: 18px;
@@ -1292,11 +1232,11 @@
       padding: 10px 15px;
       background-color: var(--espresso);
       color: var(--cream);
-      border: 1px solid rgba(247, 243, 236, 0.25);
+      border: 1px solid rgba(245, 239, 230, 0.28);
       border-radius: 2px;
-      font-size: 0.78rem;
-      font-weight: 500;
-      letter-spacing: 0.06em;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       transition: background-color 0.2s ease, border-color 0.2s ease;
     }
@@ -1310,26 +1250,25 @@
 
 <body>
   <!-- ============================================================
-       1. STICKY NAVIGATION
+       1. NAVBAR
        ============================================================ -->
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Aldo Cafe Eatery Workspace">
-        <span class="brand-wordmark">ALD<span class="bean-o" aria-hidden="true"></span></span>
-        <span class="brand-sub">Cafe · Eatery · Workspace</span>
+      <a href="#top" class="wordmark" aria-label="Aldo Cafe Eatery Workspace">
+        <span class="wordmark-name">Aldo<span class="dot">.</span></span>
+        <span class="wordmark-tag">cafe · eatery · workspace</span>
       </a>
 
       <div class="nav-right">
         <nav aria-label="Primary navigation">
           <ul class="nav-links" id="navLinks">
-            <li><a href="#spaces">Spaces</a></li>
             <li><a href="#menu">Menu</a></li>
             <li><a href="#workspace">Workspace</a></li>
             <li><a href="#story">Story</a></li>
             <li><a href="#visit">Visit</a></li>
           </ul>
         </nav>
-        <a href="#booking" class="btn-matte nav-cta">Reserve</a>
+        <a href="#booking" class="btn btn-espresso nav-btn">Reserve</a>
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
           <svg id="menuIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
             <line x1="3" y1="8" x2="21" y2="8"></line>
@@ -1341,255 +1280,218 @@
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
-    <a href="#spaces">Spaces</a>
     <a href="#menu">Menu</a>
     <a href="#workspace">Workspace</a>
     <a href="#story">Story</a>
     <a href="#visit">Visit</a>
-    <a href="#booking" class="btn-matte">Reserve a Table</a>
+    <a href="#booking" class="btn btn-espresso">Reserve a Table</a>
   </div>
 
   <main id="top">
     <!-- ============================================================
-         2. HERO — FULL-BLEED PHOTO 1, BOTTOM-LEFT TYPOGRAPHY
+         2. HERO — FULL-BLEED PHOTO 1, DEEP BOTTOM VIGNETTE
          ============================================================ -->
     <section class="hero" aria-label="Aldo Cafe Eatery Workspace">
       <img
-        class="hero-photo"
+        class="hero-img"
         src="./images/aldo-mural-booth.jpg"
-        alt="Aldo Cafe Eatery Workspace wall mural and camel tufted booth seating in Salt Lake, Sector 1, Kolkata"
+        alt="Hand-painted Aldo mural and tufted booth seating at Aldo Cafe Eatery Workspace in Salt Lake, Kolkata"
       />
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <div class="hero-text">
-          <h1 class="hero-headline">Great Coffee.<br />Honest Food.<br />Room to Stay.</h1>
-          <p class="hero-meta">Salt Lake, Sector 1, Kolkata · Open daily, 8:00 AM – 10:30 PM</p>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 class="hero-title">Great Coffee.<br />Honest Food.<br />Room to Stay.</h1>
+          <p class="hero-sub">CD Block, Salt Lake · Daily 8 AM – 10:30 PM</p>
           <div class="hero-actions">
-            <a href="https://wa.me/918100388892?text=Hi%20Aldo%20Cafe%2C%20I%27d%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="btn-matte btn-matte-light">Book via WhatsApp</a>
-            <a href="#menu" class="text-link text-link-light">Explore the Menu →</a>
+            <a href="#booking" class="btn btn-cream">Reserve a Table</a>
+            <a href="#menu" class="u-link u-link-light">View Menu</a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         3. SPACES — 01. THE CAFE & EATERY (60/40 SPLIT)
+         3. EDITORIAL INTRO — GENEROUS WHITESPACE, NO DUPLICATE PHOTO
          ============================================================ -->
-    <section class="band" id="spaces">
-      <div class="container split-row split-60-40">
-        <div>
-          <figure>
-            <div class="editorial-photo photo-cafe">
-              <img src="./images/aldo-mural-booth.jpg" alt="Tufted booth seating and pendant lamps at Aldo Cafe & Eatery" />
-            </div>
-            <figcaption class="photo-caption">Indoor booth seating along the mural wall, CD Block.</figcaption>
-          </figure>
-        </div>
-
-        <div class="split-copy">
-          <span class="index-num">01</span>
-          <h2 class="display-title">The Cafe &amp; Eatery</h2>
-          <p>
-            Warm indoor seating with cozy lighting, table-side service call buttons, and an all-day menu from 8 AM breakfast to late-evening dinner. Built for unhurried mornings and long neighborhood meals.
-          </p>
-          <div class="split-footnote">
-            Open 8:00 AM – 10:30 PM · Dine-in, takeaway &amp; Swiggy
-          </div>
+    <section class="intro-band" aria-label="About Aldo">
+      <div class="container intro-grid">
+        <p class="intro-statement">
+          A specialty coffee bar, all-day continental kitchen, and unhurried neighborhood workspace under one roof in Salt Lake’s CD Block. Drop in for an 8 AM cortado, linger on a sunlit pet-friendly patio, or gather the team inside our private room.
+        </p>
+        <div class="intro-side">
+          <p>Dine-in, takeaway, and Swiggy delivery. Dogs welcome on the outdoor patio; private room seats up to 12+ guests.</p>
+          <a href="https://wa.me/918100388892?text=Hi%20Aldo%20Cafe%2C%20I%27d%20like%20to%20inquire%20about%20the%20Private%20Group%20Room." target="_blank" rel="noopener noreferrer" class="u-link">Inquire for Private Room →</a>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         4. WORKSPACE — 02. WORK FROM ALDO (40/60 DARK SPLIT)
-         ============================================================ -->
-    <section class="band workspace-band" id="workspace">
-      <div class="container split-row split-40-60">
-        <div class="split-copy">
-          <span class="index-num">02</span>
-          <h2 class="display-title">Your Desk Away From Home—Starting at 8:00 AM.</h2>
-          <p>
-            Proper desk-height wooden tables, cane chairs, free high-speed Wi-Fi, and zero pressure to rush. Stay for an espresso or settle in for the full workday.
-          </p>
-
-          <ul class="workspace-list">
-            <li>Free High-Speed Wi-Fi <span>Included</span></li>
-            <li>Table-Side Service Call Buttons <span>Every booth &amp; table</span></li>
-            <li>Dedicated Group Meeting Room <span>By reservation</span></li>
-            <li>Free Parking Right Outside <span>Opposite Seba Hospital</span></li>
-          </ul>
-
-          <a href="https://wa.me/918100388892?text=Hi%20Aldo%20Cafe%2C%20I%27d%20like%20to%20book%20a%20work%20table%20or%20the%20private%20group%20room." target="_blank" rel="noopener noreferrer" class="btn-matte btn-matte-accent">
-            Book a Work Table or Group Room
-          </a>
-        </div>
-
-        <div>
-          <figure>
-            <div class="editorial-photo photo-workspace">
-              <img src="./images/aldo-workspace-seating.jpg" alt="Indoor wooden tables, cane chairs, and greenery inside Aldo Workspace" />
-            </div>
-            <figcaption class="photo-caption" style="color:rgba(247,243,236,0.62);">Indoor wooden tables and cane chairs for focused remote work.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         5. OUTDOOR PATIO & PRIVATE GROUP ROOM (35/65 TYPE SPLIT)
-         ============================================================ -->
-    <section class="band rule-bottom">
-      <div class="container split-row split-35-65">
-        <div>
-          <span class="index-num">03</span>
-          <h2 class="display-title">Outdoor Patio &amp; Private Group Room</h2>
-        </div>
-
-        <div class="split-copy" style="max-width: 60ch;">
-          <p style="margin-top:0; max-width:56ch;">
-            A sunlit, pet-friendly outdoor patio where dogs are welcome outside, paired with a dedicated private room indoors for team meetings, family lunches, and quiet celebrations.
-          </p>
-
-          <ul class="ledger-table">
-            <li><span>Outdoor Patio</span><strong>Dogs welcome outside</strong></li>
-            <li><span>Private Group Room</span><strong>Meetings, lunches &amp; celebrations</strong></li>
-            <li><span>Capacity</span><strong>Up to 12+ guests</strong></li>
-          </ul>
-
-          <a href="https://wa.me/918100388892?text=Hi%20Aldo%20Cafe%2C%20I%27d%20like%20to%20inquire%20about%20the%20Private%20Group%20Room." target="_blank" rel="noopener noreferrer" class="text-link">
-            Inquire for Group Room →
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         6. PRINTED CAFE MENU — 2-COL LIST + SIDE PHOTO GRID
+         4. MENU — MAGAZINE PHOTO STRIP AT TOP + PRINTED TEXT LIST
          ============================================================ -->
     <section class="band menu-band" id="menu">
       <div class="container">
-        <div class="menu-head">
-          <h2 class="display-title">Menu</h2>
-          <p>Avg. ₹950–₹1,000 for two · Extensive vegetarian &amp; vegan options · Dine-in, takeaway &amp; Swiggy delivery.</p>
+        <div class="menu-header">
+          <h2 class="display-lg">Menu</h2>
+          <p>Avg. ₹950–₹1,000 for two · Vegetarian &amp; vegan-friendly options · Dine-in, takeaway &amp; Swiggy.</p>
         </div>
 
+        <!-- Asymmetrical Magazine-Style Real Food & Coffee Strip (6 unique photos) -->
+        <div class="magazine-grid mag-row-top" aria-label="Real dishes from Aldo's kitchen and coffee bar">
+          <figure class="mag-item mag-span-5">
+            <div class="mag-frame">
+              <img src="./images/aldo-bhetki-herb-rice.jpg" alt="Roasted Bhetki in creamy herb sauce with green herb rice at Aldo" />
+            </div>
+            <figcaption>Roasted Bhetki in Creamy Herb Sauce <span>House favorite</span></figcaption>
+          </figure>
+
+          <figure class="mag-item mag-span-4">
+            <div class="mag-frame">
+              <img src="./images/aldo-herb-chicken.jpg" alt="Grilled Herb Chicken with Italian herb rice, mash, and roasted veggies at Aldo" />
+            </div>
+            <figcaption>Grilled Herb Chicken <span>Italian herb rice</span></figcaption>
+          </figure>
+
+          <figure class="mag-item mag-span-3">
+            <div class="mag-frame">
+              <img src="./images/aldo-cappuccino-lattes.jpg" alt="Two cups of classic cappuccino with latte art at Aldo Cafe" />
+            </div>
+            <figcaption>Classic Cappuccinos <span>Plant milk available</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="magazine-grid mag-row-bottom" style="margin-top:-2px;" aria-label="Brunch plates from Aldo's kitchen">
+          <figure class="mag-item mag-span-4">
+            <div class="mag-frame">
+              <img src="./images/aldo-sourdough-sandwich.jpg" alt="Grilled sourdough sandwich with sautéed veggies in herbed pesto and fries" style="object-position:center 46%;" />
+            </div>
+            <figcaption>Sourdough Pesto Sandwich <span>Veg · House favorite</span></figcaption>
+          </figure>
+
+          <figure class="mag-item mag-span-4">
+            <div class="mag-frame">
+              <img src="./images/aldo-guac-feta-toast.jpg" alt="Guacamole with feta cheese on toasted sourdough with cherry tomatoes" />
+            </div>
+            <figcaption>Guacamole &amp; Feta Toast <span>Veg</span></figcaption>
+          </figure>
+
+          <figure class="mag-item mag-span-4">
+            <div class="mag-frame">
+              <img src="./images/aldo-skillet-shakshuka.jpg" alt="Sizzling skillet shakshuka with poached eggs and grilled sourdough" style="object-position:center 56%;" />
+            </div>
+            <figcaption>Sizzling Skillet Shakshuka <span>Veg</span></figcaption>
+          </figure>
+        </div>
+
+        <!-- Underline Filter Controls -->
         <div class="menu-filters" aria-label="Filter menu">
           <div class="filter-row" role="tablist" aria-label="Menu categories">
-            <button type="button" class="filter-link active" role="tab" aria-selected="true" data-cat="all">All</button>
-            <button type="button" class="filter-link" role="tab" aria-selected="false" data-cat="coffee">Signature Coffee</button>
-            <button type="button" class="filter-link" role="tab" aria-selected="false" data-cat="brunch">Brunch &amp; Small Plates</button>
-            <button type="button" class="filter-link" role="tab" aria-selected="false" data-cat="mains">Mains &amp; Pizzas</button>
-            <button type="button" class="filter-link" role="tab" aria-selected="false" data-cat="desserts">Desserts</button>
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-cat="all">All</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="coffee">Signature Coffee</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="brunch">Brunch &amp; Small Plates</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="mains">Mains &amp; Pizzas</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="desserts">Desserts</button>
           </div>
 
           <div class="filter-row diet-row" role="group" aria-label="Dietary filter">
-            <button type="button" class="filter-link active" data-diet="all">All</button>
-            <button type="button" class="filter-link" data-diet="veg">Veg</button>
-            <button type="button" class="filter-link" data-diet="vegan">Vegan-Friendly</button>
-            <button type="button" class="filter-link" data-diet="non-veg">Non-Veg</button>
+            <button type="button" class="filter-btn active" data-diet="all">All</button>
+            <button type="button" class="filter-btn" data-diet="veg">Veg</button>
+            <button type="button" class="filter-btn" data-diet="vegan">Vegan-Friendly</button>
+            <button type="button" class="filter-btn" data-diet="non-veg">Non-Veg</button>
           </div>
         </div>
 
-        <div class="menu-layout">
-          <!-- Left: Printed 2-column typographic menu -->
-          <div>
-            <div id="menuOutput" aria-live="polite"></div>
-            <p class="menu-legend" id="menuLegend">V — Vegetarian &nbsp;·&nbsp; VG — Vegan-Friendly (or on request) &nbsp;·&nbsp; NV — Non-Vegetarian</p>
-          </div>
-
-          <!-- Right: All 6 real dish & coffee photos -->
-          <aside class="menu-photos-aside" aria-label="Photographs from the kitchen and coffee bar">
-            <p class="aside-heading">From the kitchen &amp; bar</p>
-            <div class="dish-photo-grid">
-              <figure class="dish-figure">
-                <img src="./images/aldo-herb-chicken.jpg" alt="Grilled Herb Chicken with Italian herb rice, mash, and roasted veggies" />
-                <figcaption>Grilled Herb Chicken</figcaption>
-              </figure>
-              <figure class="dish-figure">
-                <img src="./images/aldo-bhetki-herb-rice.jpg" alt="Roasted Bhetki in creamy herb sauce with green herb rice" />
-                <figcaption>Roasted Bhetki, Creamy Herb</figcaption>
-              </figure>
-              <figure class="dish-figure">
-                <img src="./images/aldo-sourdough-sandwich.jpg" alt="Sourdough sandwich with sautéed veggies in herbed pesto and fries" style="object-position:center 46%;" />
-                <figcaption>Sourdough Pesto Sandwich</figcaption>
-              </figure>
-              <figure class="dish-figure">
-                <img src="./images/aldo-guac-feta-toast.jpg" alt="Guacamole with feta cheese on toasted sourdough" />
-                <figcaption>Guacamole &amp; Feta Toast</figcaption>
-              </figure>
-              <figure class="dish-figure">
-                <img src="./images/aldo-skillet-shakshuka.jpg" alt="Sizzling skillet shakshuka with poached eggs and toasted sourdough" style="object-position:center 56%;" />
-                <figcaption>Skillet Shakshuka</figcaption>
-              </figure>
-              <figure class="dish-figure">
-                <img src="./images/aldo-cappuccino-lattes.jpg" alt="Two cups of classic cappuccino with latte art on wood table" />
-                <figcaption>Classic Cappuccinos</figcaption>
-              </figure>
-            </div>
-          </aside>
-        </div>
+        <!-- Printed 2-Column Typographic Menu -->
+        <div id="menuOutput" aria-live="polite"></div>
+        <p class="menu-legend">V — Vegetarian &nbsp;·&nbsp; VG — Vegan-Friendly (or on request) &nbsp;·&nbsp; NV — Non-Vegetarian</p>
       </div>
     </section>
 
     <!-- ============================================================
-         7. OUR STORY & COMMUNITY NOTES (40/60 ASYMMETRICAL SPLIT)
+         5. WORK FROM ALDO — DEEP ESPRESSO SECTION (UNIQUE PHOTO 2)
          ============================================================ -->
-    <section class="band" id="story">
-      <div class="container split-row split-35-65">
-        <div>
-          <h2 class="display-title">Our Story</h2>
-          <ul class="story-facts">
-            <li><span>Opened</span><strong>October 2024</strong></li>
-            <li><span>Founders</span><strong>Mousumi Sarkar &amp; Saptarsha</strong></li>
-            <li><span>Neighborhood</span><strong>Salt Lake, Sector 1</strong></li>
-            <li><span>Google Rating</span><strong>4.6 (5,700+ reviews)</strong></li>
-          </ul>
+    <section class="band workspace-band" id="workspace">
+      <div class="container workspace-grid">
+        <div class="workspace-frame">
+          <img src="./images/aldo-workspace-seating.jpg" alt="Indoor wooden worktables, cane chairs, and greenery at Aldo Workspace" />
         </div>
 
-        <div>
-          <blockquote class="story-statement">
-            “Founded by Mousumi Sarkar and Saptarsha in October 2024, Aldo was built to be more than an Instagram backdrop—a warm, women-owned Salt Lake neighborhood spot where the coffee is serious, the portions are honest, and nobody rushes you out the door.”
-          </blockquote>
+        <div class="workspace-copy">
+          <h2 class="display-lg">Work From Aldo</h2>
+          <p>
+            Proper desk-height wooden tables and cane chairs from 8 AM, with natural light and attentive table service so you never lose your flow. Stay solo for an espresso or bring the team into our quiet private room.
+          </p>
+          <div class="workspace-tags" aria-label="Workspace highlights">
+            <span>Free High-Speed Wi-Fi</span>
+            <span>Table Call Buttons</span>
+            <span>Private Group Room</span>
+            <span>Free Parking</span>
+          </div>
+          <a href="https://wa.me/918100388892?text=Hi%20Aldo%20Cafe%2C%20I%27d%20like%20to%20book%20a%20work%20table%20or%20the%20private%20group%20room." target="_blank" rel="noopener noreferrer" class="btn btn-terracotta">
+            Book a Work Table or Group Room
+          </a>
+        </div>
+      </div>
+    </section>
 
-          <div class="notes-list">
-            <blockquote class="guest-note">
-              <p>“The Vietnamese Iced Coffee and Sourdough Pesto Sandwich have quietly become my weekend morning ritual.”</p>
-              <cite>Coffee &amp; Brunch</cite>
-            </blockquote>
-            <blockquote class="guest-note">
-              <p>“Easy to work comfortably for hours with proper tables, fast Wi-Fi, and table call buttons when you need a refill.”</p>
-              <cite>Remote Workspace</cite>
-            </blockquote>
-            <blockquote class="guest-note">
-              <p>“Hosted our family lunch in the private group room—warm service, generous Bhetki portions, and zero rush.”</p>
-              <cite>Group Room</cite>
-            </blockquote>
+    <!-- ============================================================
+         6. OUR STORY + MONOGRAM STAMP + GROUNDED SOCIAL PROOF
+         ============================================================ -->
+    <section class="band story-band" id="story">
+      <div class="container">
+        <div class="story-grid">
+          <div class="stamp-wrap">
+            <!-- Tactile coffee-cup-sleeve circular stamp (used once) -->
+            <svg class="sleeve-stamp" viewBox="0 0 140 140" role="img" aria-label="Aldo CD Block Est. 2024 stamp">
+              <defs>
+                <path id="aldoStampPath" d="M 70,70 m -48,0 a 48,48 0 1,1 96,0 a 48,48 0 1,1 -96,0" />
+              </defs>
+              <circle cx="70" cy="70" r="65" fill="none" stroke="currentColor" stroke-width="1.4" />
+              <circle cx="70" cy="70" r="35" fill="none" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2.5 3" />
+              <text font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="600" fill="currentColor">
+                <textPath href="#aldoStampPath" startOffset="0%" textLength="290" lengthAdjust="spacing">ALDO · CD BLOCK · EST. 2024 · SALT LAKE ·</textPath>
+              </text>
+              <text x="70" y="75" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="500" font-style="italic" fill="currentColor">A</text>
+            </svg>
+            <h2 class="display-lg" style="font-size:clamp(1.7rem, 2.5vw, 2.2rem);">Our Story</h2>
+          </div>
+
+          <div>
+            <p class="story-copy">
+              Started in October 2024 by Mousumi Sarkar &amp; Saptarsha, Aldo is Salt Lake’s women-owned neighborhood living room—where the coffee is serious, the portions are honest, and nobody ever rushes you off your table.
+            </p>
+            <div class="social-proof-strip">
+              <p class="proof-line">4.6★ across 5,700+ Google reviews in Salt Lake.</p>
+              <p class="proof-meta">Women-owned · CD 4, Sector 1</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         8. RESERVATION SLIP — COMPACT WHATSAPP BOOKING
+         7. WHATSAPP RESERVATION SLIP (DASHED ORDER CARD)
          ============================================================ -->
     <section class="band booking-band" id="booking">
       <div class="container">
-        <div class="reservation-slip">
-          <div class="slip-left">
-            <div>
-              <h2 class="display-title" style="font-size:2rem;">Reserve a Table</h2>
-              <p>Fill out this slip and confirm directly with our team on WhatsApp.</p>
-            </div>
-            <ul class="slip-meta">
-              <li><span>Phone / WhatsApp</span>+91 81003 88892</li>
-              <li><span>Hours</span>Monday – Sunday, 8:00 AM – 10:30 PM</li>
-              <li><span>Location</span>CD 4, Sector 1 (Opposite Seba Hospital)</li>
-            </ul>
+        <div class="slip-card">
+          <div class="slip-top-bar">
+            <h2>Reserve a Table</h2>
+            <span>Reservation Slip · WhatsApp Confirmation</span>
           </div>
 
-          <div class="slip-right">
+          <div class="slip-grid">
+            <div class="slip-aside">
+              <p>Choose your space and time below. Tapping confirm opens WhatsApp with your details pre-filled for our team.</p>
+              <p class="slip-contact">
+                +91 81003 88892<br />
+                Daily, 8:00 AM – 10:30 PM<br />
+                CD 4, Opposite Seba Hospital
+              </p>
+            </div>
+
             <form class="slip-form" id="bookingForm" novalidate>
               <div>
-                <span class="slip-label" id="bookingTypeLabel">Table or Space</span>
+                <span class="slip-label" id="bookingTypeLabel">Space</span>
                 <div class="type-row" role="radiogroup" aria-labelledby="bookingTypeLabel">
                   <button type="button" class="type-opt active" role="radio" aria-checked="true" data-type="Brunch">Brunch</button>
                   <button type="button" class="type-opt" role="radio" aria-checked="false" data-type="Coffee Table">Coffee Table</button>
@@ -1598,7 +1500,7 @@
                 </div>
               </div>
 
-              <div class="slip-form-row">
+              <div class="slip-row-2">
                 <div>
                   <label class="slip-label" for="guestCount">Guests</label>
                   <select id="guestCount" class="slip-input">
@@ -1616,31 +1518,33 @@
                     <option value="12+">12+ Guests</option>
                   </select>
                 </div>
+
                 <div>
                   <label class="slip-label" for="bookingDate">Date</label>
                   <input type="date" id="bookingDate" class="slip-input" required />
                 </div>
               </div>
 
-              <div class="slip-form-row">
+              <div class="slip-row-2">
                 <div>
                   <label class="slip-label" for="timeSlot">Time</label>
                   <select id="timeSlot" class="slip-input"></select>
                 </div>
+
                 <div>
                   <label class="slip-label" for="guestName">Name</label>
                   <input type="text" id="guestName" class="slip-input" placeholder="Your full name" autocomplete="name" required />
                 </div>
               </div>
 
-              <p class="form-error" id="formError" role="alert">Please enter your name to prepare the reservation.</p>
+              <p class="form-error" id="formError" role="alert">Please enter your name to prepare the reservation slip.</p>
 
               <p class="slip-preview" id="waPreviewText" aria-live="polite"></p>
 
-              <div class="slip-footer">
-                <button type="submit" class="btn-matte">Confirm on WhatsApp</button>
+              <div class="slip-actions">
+                <button type="submit" class="btn btn-espresso">Confirm on WhatsApp</button>
                 <span class="booking-confirm" id="bookingConfirm" role="status">
-                  Ready — <a id="bookingFallbackLink" href="#" target="_blank" rel="noopener noreferrer">open WhatsApp link</a>.
+                  Prepared — <a id="bookingFallbackLink" href="#" target="_blank" rel="noopener noreferrer">open WhatsApp</a>.
                 </span>
               </div>
             </form>
@@ -1650,30 +1554,24 @@
     </section>
 
     <!-- ============================================================
-         9. VISIT US (40/60 SPLIT)
+         8. VISIT US
          ============================================================ -->
-    <section class="band" id="visit">
-      <div class="container split-row split-40-60">
-        <div>
-          <h2 class="display-title">Visit Us</h2>
-          <ul class="visit-rows">
-            <li>
-              <h3>Address</h3>
-              <p>CD 4, CD Block, Sector 1, Salt Lake (Bidhannagar), Kolkata, West Bengal 700064</p>
-              <span class="visit-note">Directly opposite Seba Hospital</span>
-            </li>
-            <li>
-              <h3>Hours</h3>
-              <p>Monday – Sunday, 8:00 AM – 10:30 PM</p>
-            </li>
-            <li>
-              <h3>Phone / WhatsApp</h3>
-              <p><a href="tel:+918100388892">+91 81003 88892</a></p>
-            </li>
-          </ul>
+    <section class="band visit-band" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-copy">
+          <h2 class="display-lg">Visit Us</h2>
+          <p class="visit-address">
+            CD 4, CD Block, Sector 1, Salt Lake (Bidhannagar)<br />
+            Kolkata, West Bengal 700064<br />
+            <span style="color:var(--muted); font-family:var(--display); font-style:italic; font-size:0.9rem;">Directly opposite Seba Hospital</span>
+          </p>
+          <p class="visit-hours">
+            Monday – Sunday, 8:00 AM – 10:30 PM<br />
+            <a href="tel:+918100388892" style="color:var(--espresso); font-weight:500;">+91 81003 88892</a>
+          </p>
           <div class="visit-links">
-            <a href="https://www.google.com/maps/search/?api=1&query=Aldo+Cafe+Eatery+Workspace+CD+4+Sector+1+Salt+Lake+Kolkata+700064" target="_blank" rel="noopener noreferrer" class="text-link">Get Directions →</a>
-            <a href="https://wa.me/918100388892" target="_blank" rel="noopener noreferrer" class="text-link">WhatsApp →</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Aldo+Cafe+Eatery+Workspace+CD+4+Sector+1+Salt+Lake+Kolkata+700064" target="_blank" rel="noopener noreferrer" class="u-link">Get Directions →</a>
+            <a href="https://wa.me/918100388892" target="_blank" rel="noopener noreferrer" class="u-link">WhatsApp →</a>
           </div>
         </div>
 
@@ -1701,15 +1599,14 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <a href="#top" class="brand" aria-label="Aldo Cafe Eatery Workspace">
-            <span class="brand-wordmark">ALD<span class="bean-o" aria-hidden="true"></span></span>
-            <span class="brand-sub">Cafe · Eatery · Workspace</span>
+          <a href="#top" class="wordmark" aria-label="Aldo Cafe Eatery Workspace">
+            <span class="wordmark-name">Aldo<span class="dot">.</span></span>
+            <span class="wordmark-tag">cafe · eatery · workspace</span>
           </a>
           <p class="footer-amenities">Women-Owned · Free Parking · Pet-Friendly Patio · LGBTQ+ &amp; Family Friendly · Dine-in, Takeaway &amp; Swiggy</p>
         </div>
 
         <ul class="footer-nav">
-          <li><a href="#spaces">Spaces</a></li>
           <li><a href="#menu">Menu</a></li>
           <li><a href="#workspace">Workspace</a></li>
           <li><a href="#story">Story</a></li>
@@ -1721,7 +1618,7 @@
     </div>
   </footer>
 
-  <!-- Minimal flat floating WhatsApp action -->
+  <!-- Minimal matte WhatsApp dock -->
   <a
     href="https://wa.me/918100388892?text=Hi%20Aldo%20Cafe%2C%20I%27d%20like%20to%20inquire%20about%20a%20table%20or%20workspace."
     target="_blank"
@@ -1768,7 +1665,7 @@
       },
       { rootMargin: '-35% 0px -55% 0px' }
     );
-    ['spaces', 'menu', 'workspace', 'story', 'visit'].forEach((id) => {
+    ['menu', 'workspace', 'story', 'visit'].forEach((id) => {
       const el = document.getElementById(id);
       if (el) navObserver.observe(el);
     });
@@ -1821,9 +1718,9 @@
     const dietBtns = Array.from(document.querySelectorAll('[data-diet]'));
 
     const formatCode = (diet) => {
-      if (diet.includes('non-veg')) return '<span class="menu-code nv">NV</span>';
-      if (diet.includes('vegan')) return '<span class="menu-code">V · VG</span>';
-      return '<span class="menu-code">V</span>';
+      if (diet.includes('non-veg')) return '<span class="diet-code nv">NV</span>';
+      if (diet.includes('vegan')) return '<span class="diet-code">V · VG</span>';
+      return '<span class="diet-code">V</span>';
     };
 
     const renderMenu = () => {
@@ -1835,7 +1732,7 @@
         menuOutput.innerHTML = `
           <div class="menu-empty">
             <p>No dishes match that combination.</p>
-            <button type="button" class="text-link" id="resetMenuBtn" style="margin-top:10px;">Reset filters</button>
+            <button type="button" class="u-link" id="resetMenuBtn" style="margin-top:10px;">Reset filters</button>
           </div>
         `;
         document.getElementById('resetMenuBtn').addEventListener('click', () => {
@@ -1871,7 +1768,7 @@
                       ${formatCode(i.diet)}
                     </div>
                     <p class="menu-entry-desc">${i.desc}</p>
-                    ${i.fav ? '<span class="menu-fav-note">House favorite</span>' : ''}
+                    ${i.fav ? '<span class="fav-note">House favorite</span>' : ''}
                   </article>
                 `
                   )
