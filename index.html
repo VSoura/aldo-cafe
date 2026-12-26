@@ -228,36 +228,42 @@
 
     .wordmark {
       display: inline-flex;
-      align-items: baseline;
-      gap: 11px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 3px;
       line-height: 1;
+      flex-shrink: 0;
     }
 
-    .wordmark-name {
-      font-family: var(--display);
-      font-size: 1.92rem;
-      font-weight: 500;
-      font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 72;
-      letter-spacing: -0.04em;
-      color: var(--espresso);
-      line-height: 0.9;
+    .wordmark-logo {
+      display: block;
+      height: 28px;
+      width: auto;
+      object-fit: contain;
     }
 
-    .wordmark-name .dot {
-      color: var(--terracotta);
+    @media (min-width: 768px) {
+      .wordmark-logo {
+        height: 31px;
+      }
     }
 
     .wordmark-tag {
-      display: none;
-      font-size: 0.68rem;
-      letter-spacing: 0.16em;
-      text-transform: lowercase;
+      display: block;
+      font-family: var(--sans);
+      font-size: 8.2px;
+      font-weight: 500;
+      letter-spacing: 0.145em;
+      text-transform: uppercase;
       color: var(--muted);
+      line-height: 1;
+      white-space: nowrap;
     }
 
-    @media (min-width: 640px) {
+    @media (min-width: 768px) {
       .wordmark-tag {
-        display: inline;
+        font-size: 8.5px;
+        letter-spacing: 0.16em;
       }
     }
 
@@ -427,54 +433,59 @@
     }
 
     /* ============================================================
-       3. EDITORIAL INTRO (GENEROUS WHITESPACE, NO DUPLICATE PHOTO)
+       3. EDITORIAL INTRO (COMPACT ON MOBILE, NO DUPLICATE PHOTO)
        ============================================================ */
     .intro-band {
-      padding-block: 74px;
+      padding-block: 38px;
       background-color: var(--cream);
     }
 
     @media (min-width: 960px) {
       .intro-band {
-        padding-block: 104px;
+        padding-block: 78px;
       }
     }
 
     .intro-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 28px;
+      gap: 14px;
       align-items: end;
     }
 
     @media (min-width: 900px) {
       .intro-grid {
-        grid-template-columns: 1.65fr 0.75fr;
-        gap: 64px;
+        grid-template-columns: 1.5fr 0.9fr;
+        gap: 56px;
       }
     }
 
     .intro-statement {
       font-family: var(--display);
-      font-size: clamp(1.55rem, 2.7vw, 2.3rem);
+      font-size: clamp(1.52rem, 2.5vw, 2.2rem);
       font-weight: 400;
       font-variation-settings: "SOFT" 70, "WONK" 0;
-      line-height: 1.34;
+      line-height: 1.28;
       letter-spacing: -0.018em;
       color: var(--espresso);
       max-width: 28ch;
     }
 
     .intro-side {
-      font-size: 0.9rem;
-      line-height: 1.65;
+      font-size: 0.92rem;
+      line-height: 1.6;
       color: var(--muted);
-      border-left: 1px solid var(--rule-strong);
-      padding-left: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .intro-side {
+        border-left: 1px solid var(--rule-strong);
+        padding-left: 22px;
+      }
     }
 
     .intro-side a {
-      margin-top: 14px;
+      margin-top: 12px;
     }
 
     /* ============================================================
@@ -1190,12 +1201,23 @@
       }
     }
 
-    .site-footer .wordmark-name {
-      color: var(--cream);
+    .site-footer .wordmark-plate {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 3px;
+      background-color: var(--cream);
+      padding: 10px 14px 9px;
+      border-radius: 2px;
+      margin-bottom: 6px;
+    }
+
+    .site-footer .wordmark-logo {
+      height: 28px;
     }
 
     .site-footer .wordmark-tag {
-      color: rgba(245, 239, 230, 0.58);
+      color: var(--muted);
     }
 
     .footer-amenities {
@@ -1255,8 +1277,8 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#top" class="wordmark" aria-label="Aldo Cafe Eatery Workspace">
-        <span class="wordmark-name">Aldo<span class="dot">.</span></span>
-        <span class="wordmark-tag">cafe · eatery · workspace</span>
+        <img class="wordmark-logo" src="./images/aldo-logo-mark.png" alt="Aldo" />
+        <span class="wordmark-tag">Cafe · Eatery · Workspace</span>
       </a>
 
       <div class="nav-right">
@@ -1311,15 +1333,15 @@
     </section>
 
     <!-- ============================================================
-         3. EDITORIAL INTRO — GENEROUS WHITESPACE, NO DUPLICATE PHOTO
+         3. EDITORIAL INTRO (COMPACT MOBILE TYPE, NO DUPLICATION)
          ============================================================ -->
     <section class="intro-band" aria-label="About Aldo">
       <div class="container intro-grid">
         <p class="intro-statement">
-          A specialty coffee bar, all-day continental kitchen, and unhurried neighborhood workspace under one roof in Salt Lake’s CD Block. Drop in for an 8 AM cortado, linger on a sunlit pet-friendly patio, or gather the team inside our private room.
+          A specialty coffee bar, all-day kitchen, and neighborhood workspace under one roof in CD Block.
         </p>
         <div class="intro-side">
-          <p>Dine-in, takeaway, and Swiggy delivery. Dogs welcome on the outdoor patio; private room seats up to 12+ guests.</p>
+          <p>Drop in for an 8 AM cortado, linger on our pet-friendly patio, or book the private room for 12+ guests.</p>
           <a href="https://wa.me/918100388892?text=Hi%20Aldo%20Cafe%2C%20I%27d%20like%20to%20inquire%20about%20the%20Private%20Group%20Room." target="_blank" rel="noopener noreferrer" class="u-link">Inquire for Private Room →</a>
         </div>
       </div>
@@ -1599,9 +1621,9 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <a href="#top" class="wordmark" aria-label="Aldo Cafe Eatery Workspace">
-            <span class="wordmark-name">Aldo<span class="dot">.</span></span>
-            <span class="wordmark-tag">cafe · eatery · workspace</span>
+          <a href="#top" class="wordmark-plate" aria-label="Aldo Cafe Eatery Workspace">
+            <img class="wordmark-logo" src="./images/aldo-logo-mark.png" alt="Aldo" />
+            <span class="wordmark-tag">Cafe · Eatery · Workspace</span>
           </a>
           <p class="footer-amenities">Women-Owned · Free Parking · Pet-Friendly Patio · LGBTQ+ &amp; Family Friendly · Dine-in, Takeaway &amp; Swiggy</p>
         </div>
